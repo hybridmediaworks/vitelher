@@ -1,0 +1,160 @@
+<svg width="458" height="238" viewBox="0 0 458 238" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.85578 5.72C7.41578 5.72 7.84911 5.88333 8.15578 6.21C8.46911 6.53 8.62578 6.96 8.62578 7.5V11H7.82578V7.58C7.82578 6.82 7.46578 6.44 6.74578 6.44C6.36578 6.44 6.04911 6.59333 5.79578 6.9C5.54911 7.2 5.42578 7.62667 5.42578 8.18V11H4.62578V7.58C4.62578 6.82 4.26578 6.44 3.54578 6.44C3.17245 6.44 2.85911 6.59333 2.60578 6.9C2.35245 7.2 2.22578 7.62667 2.22578 8.18V11H1.42578V5.84H2.18578V6.6C2.52578 6.01333 3.02245 5.72 3.67578 5.72C4.44911 5.72 4.97911 6.04333 5.26578 6.69C5.62578 6.04333 6.15578 5.72 6.85578 5.72ZM13.8442 10.35H14.1342V11C14.0009 11.02 13.8542 11.03 13.6942 11.03C13.1542 11.03 12.8642 10.7833 12.8242 10.29C12.4642 10.8433 11.9042 11.12 11.1442 11.12C10.5776 11.12 10.1309 10.99 9.80422 10.73C9.48422 10.4633 9.32422 10.09 9.32422 9.61C9.32422 8.67667 9.96089 8.14333 11.2342 8.01L11.9742 7.93C12.5142 7.87 12.7842 7.63333 12.7842 7.22C12.7842 6.93333 12.6942 6.72667 12.5142 6.6C12.3409 6.47333 12.0442 6.41 11.6242 6.41C11.1776 6.41 10.8542 6.48667 10.6542 6.64C10.4609 6.78667 10.3509 7.05 10.3242 7.43H9.52422C9.59089 6.29 10.2909 5.72 11.6242 5.72C12.9176 5.72 13.5642 6.22 13.5642 7.22V10.1C13.5642 10.2667 13.6576 10.35 13.8442 10.35ZM11.1842 10.44C11.6109 10.44 11.9842 10.31 12.3042 10.05C12.6242 9.79667 12.7842 9.43333 12.7842 8.96V8.35C12.6376 8.46333 12.4109 8.53667 12.1042 8.57L11.3542 8.66C10.9209 8.71333 10.6109 8.81333 10.4242 8.96C10.2442 9.10667 10.1542 9.31667 10.1542 9.59C10.1542 9.85667 10.2409 10.0667 10.4142 10.22C10.5876 10.3667 10.8442 10.44 11.1842 10.44ZM18.8491 5.84L16.9791 8.36L18.9491 11H18.0091L17.7291 10.61C17.2424 9.91667 16.8391 9.35667 16.5191 8.93C16.0391 9.57667 15.6291 10.14 15.2891 10.62L15.0191 11H14.0891L16.0591 8.36L14.1891 5.84H15.1291L15.5291 6.39C15.9757 6.99 16.3091 7.45667 16.5291 7.79C17.0357 7.07667 17.3691 6.61 17.5291 6.39L17.9191 5.84H18.8491Z" fill="white"/>
+<path d="M6.62922 229.72C7.18922 229.72 7.62255 229.883 7.92922 230.21C8.24255 230.53 8.39922 230.96 8.39922 231.5V235H7.59922V231.58C7.59922 230.82 7.23922 230.44 6.51922 230.44C6.13922 230.44 5.82255 230.593 5.56922 230.9C5.32255 231.2 5.19922 231.627 5.19922 232.18V235H4.39922V231.58C4.39922 230.82 4.03922 230.44 3.31922 230.44C2.94589 230.44 2.63255 230.593 2.37922 230.9C2.12589 231.2 1.99922 231.627 1.99922 232.18V235H1.19922V229.84H1.95922V230.6C2.29922 230.013 2.79589 229.72 3.44922 229.72C4.22255 229.72 4.75255 230.043 5.03922 230.69C5.39922 230.043 5.92922 229.72 6.62922 229.72ZM10.2177 229.06H9.36766V228.08H10.2177V229.06ZM10.1977 235H9.39766V229.84H10.1977V235ZM13.5796 229.72C14.1529 229.72 14.5996 229.877 14.9196 230.19C15.2396 230.503 15.3996 230.943 15.3996 231.51V235H14.5996V231.59C14.5996 230.823 14.2063 230.44 13.4196 230.44C13.0463 230.44 12.7163 230.58 12.4296 230.86C12.1429 231.14 11.9996 231.547 11.9996 232.08V235H11.1996V229.84H11.9596V230.61C12.3529 230.017 12.8929 229.72 13.5796 229.72Z" fill="white"/>
+<g clip-path="url(#clip0_155_4785)">
+<rect x="28" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="28" y="111.5" width="10" height="120" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip1_155_4785)">
+<rect x="48" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="47.6641" y="161.5" width="10" height="70" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip2_155_4785)">
+<rect x="68" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="68.3359" y="201.5" width="10" height="30" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip3_155_4785)">
+<rect x="88" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="88" y="147.5" width="10" height="84" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip4_155_4785)">
+<rect x="108" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="107.664" y="92.5" width="10" height="139" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip5_155_4785)">
+<rect x="128" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="128.336" y="66.5" width="10" height="165" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip6_155_4785)">
+<rect x="148" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="148" y="185.5" width="10" height="46" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip7_155_4785)">
+<rect x="168" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="167.664" y="215.5" width="10" height="16" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip8_155_4785)">
+<rect x="188" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="188.336" y="184.5" width="10" height="47" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip9_155_4785)">
+<rect x="208" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="208" y="154.5" width="10" height="77" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip10_155_4785)">
+<rect x="228" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="227.664" y="57.5" width="10" height="174" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip11_155_4785)">
+<rect x="248" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="248.336" y="55.5" width="10" height="176" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip12_155_4785)">
+<rect x="268" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="268" y="82.5" width="10" height="149" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip13_155_4785)">
+<rect x="288" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="287.664" y="78.5" width="10" height="153" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip14_155_4785)">
+<rect x="308" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="308.336" y="172.5" width="10" height="59" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip15_155_4785)">
+<rect x="328" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="328" y="52.5" width="10" height="179" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip16_155_4785)">
+<rect x="348" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="347.664" y="148.5" width="10" height="83" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip17_155_4785)">
+<rect x="368" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="368.336" y="66.5" width="10" height="165" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip18_155_4785)">
+<rect x="388" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="388" y="131.5" width="10" height="100" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip19_155_4785)">
+<rect x="408" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="407.664" y="92.5" width="10" height="139" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip20_155_4785)">
+<rect x="428" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="428.336" y="78.5" width="10" height="153" rx="5" fill="#E4FF60"/>
+</g>
+<g clip-path="url(#clip21_155_4785)">
+<rect x="448" y="6.5" width="10" height="225" rx="5" fill="white" fill-opacity="0.2"/>
+<rect x="448" y="146.5" width="10" height="85" rx="5" fill="#E4FF60"/>
+</g>
+<defs>
+<clipPath id="clip0_155_4785">
+<rect x="28" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip1_155_4785">
+<rect x="48" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip2_155_4785">
+<rect x="68" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip3_155_4785">
+<rect x="88" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip4_155_4785">
+<rect x="108" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip5_155_4785">
+<rect x="128" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip6_155_4785">
+<rect x="148" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip7_155_4785">
+<rect x="168" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip8_155_4785">
+<rect x="188" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip9_155_4785">
+<rect x="208" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip10_155_4785">
+<rect x="228" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip11_155_4785">
+<rect x="248" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip12_155_4785">
+<rect x="268" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip13_155_4785">
+<rect x="288" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip14_155_4785">
+<rect x="308" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip15_155_4785">
+<rect x="328" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip16_155_4785">
+<rect x="348" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip17_155_4785">
+<rect x="368" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip18_155_4785">
+<rect x="388" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip19_155_4785">
+<rect x="408" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip20_155_4785">
+<rect x="428" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+<clipPath id="clip21_155_4785">
+<rect x="448" y="6.5" width="10" height="225" rx="5" fill="white"/>
+</clipPath>
+</defs>
+</svg>
